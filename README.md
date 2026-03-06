@@ -1,7 +1,7 @@
 # Sales Dashboard
 # Dashboard Preview
 
-![Hospital Dashboard](Screenshots.png)
+![Hospital Dashboard](Screenshots/1.png)
 ## Project Overview
 The **Excel Sales Dashboard** is an interactive reporting solution designed to analyze and visualize sales data efficiently. It converts raw sales records into meaningful insights using Excel features such as Pivot Tables, Charts, Slicers, and advanced formulas.
 
